@@ -1,6 +1,6 @@
 # 部落格主要設定檔
 # 標題與描述是暫定的，可以直接改這裡
-baseURL = "https://secplumber.github.io/"
+baseURL = "https://secplumber.tw/"
 title = "ISO 27001 實務筆記"
 theme = "PaperMod"
 
