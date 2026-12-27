@@ -1,6 +1,6 @@
 {{- /* 訪客統計（Cloudflare Web Analytics）：只在正式網站載入，本機預覽不算；hugo.toml 沒填代碼就不輸出 */ -}}
 {{- with site.Params.cloudflareAnalyticsToken -}}
 {{- if hugo.IsProduction }}
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>
 {{- end -}}
 {{- end -}}
