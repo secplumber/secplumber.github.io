@@ -1,0 +1,95 @@
+# ISO/IEC 27002:2022 的 93 項控制措施（和 ISO/IEC 27001:2022 附錄 A 的編號相同）
+# 文章用 front matter 的 controls = ["5.18"] 對應到這裡的 id。
+- {id: "5.1", theme: "5", zh: "資訊安全政策", en: "Policies for information security"}
+- {id: "5.2", theme: "5", zh: "資訊安全角色與責任", en: "Information security roles and responsibilities"}
+- {id: "5.3", theme: "5", zh: "職務分離", en: "Segregation of duties"}
+- {id: "5.4", theme: "5", zh: "管理階層責任", en: "Management responsibilities"}
+- {id: "5.5", theme: "5", zh: "與主管機關聯繫", en: "Contact with authorities"}
+- {id: "5.6", theme: "5", zh: "與特殊利益團體聯繫", en: "Contact with special interest groups"}
+- {id: "5.7", theme: "5", zh: "威脅情資", en: "Threat intelligence"}
+- {id: "5.8", theme: "5", zh: "專案管理中的資訊安全", en: "Information security in project management"}
+- {id: "5.9", theme: "5", zh: "資訊及其他相關資產清冊", en: "Inventory of information and other associated assets"}
+- {id: "5.10", theme: "5", zh: "資訊及其他相關資產之可接受使用", en: "Acceptable use of information and other associated assets"}
+- {id: "5.11", theme: "5", zh: "資產歸還", en: "Return of assets"}
+- {id: "5.12", theme: "5", zh: "資訊分級", en: "Classification of information"}
+- {id: "5.13", theme: "5", zh: "資訊標示", en: "Labelling of information"}
+- {id: "5.14", theme: "5", zh: "資訊傳輸", en: "Information transfer"}
+- {id: "5.15", theme: "5", zh: "存取控制", en: "Access control"}
+- {id: "5.16", theme: "5", zh: "身分管理", en: "Identity management"}
+- {id: "5.17", theme: "5", zh: "鑑別資訊", en: "Authentication information"}
+- {id: "5.18", theme: "5", zh: "存取權限", en: "Access rights"}
+- {id: "5.19", theme: "5", zh: "供應商關係中的資訊安全", en: "Information security in supplier relationships"}
+- {id: "5.20", theme: "5", zh: "供應商協議中的資訊安全處理", en: "Addressing information security within supplier agreements"}
+- {id: "5.21", theme: "5", zh: "ICT 供應鏈資訊安全管理", en: "Managing information security in the ICT supply chain"}
+- {id: "5.22", theme: "5", zh: "供應商服務之監督、審查及變更管理", en: "Monitoring, review and change management of supplier services"}
+- {id: "5.23", theme: "5", zh: "使用雲端服務之資訊安全", en: "Information security for use of cloud services"}
+- {id: "5.24", theme: "5", zh: "資訊安全事件管理規劃與準備", en: "Information security incident management planning and preparation"}
+- {id: "5.25", theme: "5", zh: "資訊安全事件之評估與決策", en: "Assessment and decision on information security events"}
+- {id: "5.26", theme: "5", zh: "資訊安全事件之回應", en: "Response to information security incidents"}
+- {id: "5.27", theme: "5", zh: "從資訊安全事件中學習", en: "Learning from information security incidents"}
+- {id: "5.28", theme: "5", zh: "證據蒐集", en: "Collection of evidence"}
+- {id: "5.29", theme: "5", zh: "中斷期間之資訊安全", en: "Information security during disruption"}
+- {id: "5.30", theme: "5", zh: "ICT 營運持續準備", en: "ICT readiness for business continuity"}
+- {id: "5.31", theme: "5", zh: "法律、法令、監管及契約要求", en: "Legal, statutory, regulatory and contractual requirements"}
+- {id: "5.32", theme: "5", zh: "智慧財產權", en: "Intellectual property rights"}
+- {id: "5.33", theme: "5", zh: "紀錄保護", en: "Protection of records"}
+- {id: "5.34", theme: "5", zh: "隱私及個人識別資訊（PII）保護", en: "Privacy and protection of PII"}
+- {id: "5.35", theme: "5", zh: "資訊安全之獨立審查", en: "Independent review of information security"}
+- {id: "5.36", theme: "5", zh: "資訊安全政策、規則及標準之遵循", en: "Compliance with policies, rules and standards for information security"}
+- {id: "5.37", theme: "5", zh: "文件化操作程序", en: "Documented operating procedures"}
+- {id: "6.1", theme: "6", zh: "篩選", en: "Screening"}
+- {id: "6.2", theme: "6", zh: "聘僱條款及條件", en: "Terms and conditions of employment"}
+- {id: "6.3", theme: "6", zh: "資訊安全認知、教育及訓練", en: "Information security awareness, education and training"}
+- {id: "6.4", theme: "6", zh: "懲戒程序", en: "Disciplinary process"}
+- {id: "6.5", theme: "6", zh: "聘僱終止或變更後之責任", en: "Responsibilities after termination or change of employment"}
+- {id: "6.6", theme: "6", zh: "保密或不揭露協議", en: "Confidentiality or non-disclosure agreements"}
+- {id: "6.7", theme: "6", zh: "遠距工作", en: "Remote working"}
+- {id: "6.8", theme: "6", zh: "資訊安全事件通報", en: "Information security event reporting"}
+- {id: "7.1", theme: "7", zh: "實體安全邊界", en: "Physical security perimeters"}
+- {id: "7.2", theme: "7", zh: "實體進入", en: "Physical entry"}
+- {id: "7.3", theme: "7", zh: "辦公室、房間及設施之安全防護", en: "Securing offices, rooms and facilities"}
+- {id: "7.4", theme: "7", zh: "實體安全監控", en: "Physical security monitoring"}
+- {id: "7.5", theme: "7", zh: "防範實體及環境威脅", en: "Protecting against physical and environmental threats"}
+- {id: "7.6", theme: "7", zh: "在安全區域工作", en: "Working in secure areas"}
+- {id: "7.7", theme: "7", zh: "清理桌面與清理螢幕", en: "Clear desk and clear screen"}
+- {id: "7.8", theme: "7", zh: "設備放置及保護", en: "Equipment siting and protection"}
+- {id: "7.9", theme: "7", zh: "場外資產之安全", en: "Security of assets off-premises"}
+- {id: "7.10", theme: "7", zh: "儲存媒體", en: "Storage media"}
+- {id: "7.11", theme: "7", zh: "支援性公用設施", en: "Supporting utilities"}
+- {id: "7.12", theme: "7", zh: "纜線安全", en: "Cabling security"}
+- {id: "7.13", theme: "7", zh: "設備維護", en: "Equipment maintenance"}
+- {id: "7.14", theme: "7", zh: "設備之安全處置或再使用", en: "Secure disposal or re-use of equipment"}
+- {id: "8.1", theme: "8", zh: "使用者端點裝置", en: "User endpoint devices"}
+- {id: "8.2", theme: "8", zh: "特權存取權限", en: "Privileged access rights"}
+- {id: "8.3", theme: "8", zh: "資訊存取限制", en: "Information access restriction"}
+- {id: "8.4", theme: "8", zh: "原始碼存取", en: "Access to source code"}
+- {id: "8.5", theme: "8", zh: "安全鑑別", en: "Secure authentication"}
+- {id: "8.6", theme: "8", zh: "容量管理", en: "Capacity management"}
+- {id: "8.7", theme: "8", zh: "防範惡意程式", en: "Protection against malware"}
+- {id: "8.8", theme: "8", zh: "技術弱點管理", en: "Management of technical vulnerabilities"}
+- {id: "8.9", theme: "8", zh: "組態管理", en: "Configuration management"}
+- {id: "8.10", theme: "8", zh: "資訊刪除", en: "Information deletion"}
+- {id: "8.11", theme: "8", zh: "資料遮罩", en: "Data masking"}
+- {id: "8.12", theme: "8", zh: "資料外洩防護", en: "Data leakage prevention"}
+- {id: "8.13", theme: "8", zh: "資訊備份", en: "Information backup"}
+- {id: "8.14", theme: "8", zh: "資訊處理設施之備援", en: "Redundancy of information processing facilities"}
+- {id: "8.15", theme: "8", zh: "日誌紀錄", en: "Logging"}
+- {id: "8.16", theme: "8", zh: "監控活動", en: "Monitoring activities"}
+- {id: "8.17", theme: "8", zh: "時鐘同步", en: "Clock synchronization"}
+- {id: "8.18", theme: "8", zh: "特權公用程式之使用", en: "Use of privileged utility programs"}
+- {id: "8.19", theme: "8", zh: "作業系統軟體安裝", en: "Installation of software on operational systems"}
+- {id: "8.20", theme: "8", zh: "網路安全", en: "Networks security"}
+- {id: "8.21", theme: "8", zh: "網路服務安全", en: "Security of network services"}
+- {id: "8.22", theme: "8", zh: "網路隔離", en: "Segregation of networks"}
+- {id: "8.23", theme: "8", zh: "網頁過濾", en: "Web filtering"}
+- {id: "8.24", theme: "8", zh: "密碼技術之使用", en: "Use of cryptography"}
+- {id: "8.25", theme: "8", zh: "安全開發生命週期", en: "Secure development life cycle"}
+- {id: "8.26", theme: "8", zh: "應用系統安全要求", en: "Application security requirements"}
+- {id: "8.27", theme: "8", zh: "安全系統架構及工程原則", en: "Secure system architecture and engineering principles"}
+- {id: "8.28", theme: "8", zh: "安全程式開發", en: "Secure coding"}
+- {id: "8.29", theme: "8", zh: "開發及驗收中的安全測試", en: "Security testing in development and acceptance"}
+- {id: "8.30", theme: "8", zh: "委外開發", en: "Outsourced development"}
+- {id: "8.31", theme: "8", zh: "開發、測試及正式環境之分離", en: "Separation of development, test and production environments"}
+- {id: "8.32", theme: "8", zh: "變更管理", en: "Change management"}
+- {id: "8.33", theme: "8", zh: "測試資訊", en: "Test information"}
+- {id: "8.34", theme: "8", zh: "稽核測試期間之資訊系統保護", en: "Protection of information systems during audit testing"}

@@ -1,0 +1,24 @@
+{{- /* 控制措施對照表：列出某一類的控制措施，並自動連到 front matter 有標 controls 的已發布文章。
+       用法：{{< control-map theme="5" >}}　　theme 可為 5、6、7、8
+             {{< control-map summary="true" >}}　顯示已經寫了幾項 */ -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $all := hugo.Data.controls -}}
+{{- if .Get "summary" -}}
+  {{- $done := 0 -}}
+  {{- range $all -}}{{- if where $posts "Params.controls" "intersect" (slice .id) -}}{{- $done = add $done 1 -}}{{- end -}}{{- end -}}
+  <p>目前寫了 <strong>{{ $done }}</strong> 項，共 {{ len $all }} 項。</p>
+{{- else -}}
+<table>
+  <thead><tr><th style="white-space:nowrap">編號</th><th>控制措施</th><th>文章</th></tr></thead>
+  <tbody>
+  {{- range where $all "theme" (.Get "theme") }}
+    {{- $matches := where $posts "Params.controls" "intersect" (slice .id) }}
+    <tr>
+      <td id="c-{{ replace .id "." "-" }}">{{ .id }}</td>
+      <td>{{ .zh }}<br><small style="color:var(--secondary)">{{ .en }}</small></td>
+      <td>{{ range $i, $p := $matches.ByDate }}{{ if $i }}<br>{{ end }}<a href="{{ $p.RelPermalink }}">{{ $p.LinkTitle }}</a>{{ else }}—{{ end }}</td>
+    </tr>
+  {{- end }}
+  </tbody>
+</table>
+{{- end -}}

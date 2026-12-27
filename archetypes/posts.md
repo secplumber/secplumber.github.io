@@ -5,6 +5,8 @@ draft = true
 categories = ["ISO 27001"]
 tags = []
 series = []
+# 對應的控制措施編號，例如 ["5.18", "8.2"]。填了之後，文章地圖會自動連到這一篇。一定要加引號
+controls = []
 summary = ""
 +++
 
