@@ -1,0 +1,6 @@
+# Hugo 產生的輸出與暫存檔，不進版控
+/public/
+/resources/_gen/
+.hugo_build.lock
+.DS_Store
+~$*
