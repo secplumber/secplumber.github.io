@@ -24,6 +24,8 @@ enableRobotsTXT = true
   series = "series"
 
 [params]
+  # Cloudflare Web Analytics 的網站代碼；留空就不載入統計
+  cloudflareAnalyticsToken = ""
   env = "production"
   description = "從資訊人員的角度，寫 ISO 27001 的日常紀錄怎麼做、怎麼省力。"
   # 每篇文章標題下方顯示的作者（筆名）
