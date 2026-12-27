@@ -16,6 +16,10 @@ on:
     branches:
       - main
   workflow_dispatch:
+  # 每天台灣時間早上 6:10 自動重新建置（cron 用的是 UTC，所以寫 22:10）。
+  # 文章的日期填未來的時間，到了那天就會自動出現，不用再手動推送。
+  schedule:
+    - cron: '10 22 * * *'
 permissions:
   contents: read
   pages: write
