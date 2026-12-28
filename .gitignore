@@ -4,3 +4,6 @@
 .hugo_build.lock
 .DS_Store
 ~$*
+
+# 本機專用的 Claude 指示，不進版控
+CLAUDE.md

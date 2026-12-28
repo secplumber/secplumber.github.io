@@ -89,3 +89,5 @@ Domain Admins、Enterprise Admins、Schema Admins、Administrators、Account Ope
 ---
 
 本文為個人經驗分享，實際要求以驗證機構的判斷為準。
+
+完整的文章地圖請看 [93 項控制措施各自對應哪一篇]({{< relref "control-map.md" >}})。
