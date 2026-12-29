@@ -87,3 +87,12 @@ Domain Admins、Enterprise Admins、Schema Admins、Administrators、Account Ope
 ---
 
 本文為個人經驗分享，實際要求以驗證機構的判斷為準。
+
+ISO 27001:2022 附錄 A 有 93 項控制措施，我會一項一項寫。想查某一項有沒有文章，可以看完整的 [文章地圖](https://secplumber.tw/posts/control-map/)。
+
+目前寫好的：
+
+| 編號 | 控制措施 | 文章 |
+|---|---|---|
+| 5.18 | 存取權限 | [權限定期審查怎麼做才不會每季崩潰](https://secplumber.tw/posts/access-rights-review/) |
+| 8.2 | 特權存取權限 | [誰有管理者權限？這份名單要審得比一般帳號更勤](https://secplumber.tw/posts/privileged-access-review/) |
