@@ -1,0 +1,5 @@
+{{- /* 醒目警告框。用法：{{< warning title="標題" >}}內文（可用 **粗體**）{{< /warning >}} */ -}}
+<div style="border-left:4px solid #e03131;background:rgba(224,49,49,.09);padding:.85em 1.1em;border-radius:6px;margin:1.4em 0;color:inherit;">
+  <div style="color:#e03131;font-weight:700;margin-bottom:.35em;">⚠️ {{ .Get "title" | default "重要提醒" }}</div>
+  <div>{{ .Inner | markdownify }}</div>
+</div>
