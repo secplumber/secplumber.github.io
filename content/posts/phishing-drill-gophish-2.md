@@ -1,6 +1,6 @@
 +++
 title = "用 GoPhish 做內部釣魚演練（二）：寄出第一封測試信，安全不踩雷"
-date = 2027-01-05T06:00:00+08:00
+date = 2027-01-02T09:00:00+08:00
 draft = false
 categories = ["ISO 27001"]
 tags = ["資安意識", "教育訓練", "釣魚演練", "GoPhish", "Docker"]
